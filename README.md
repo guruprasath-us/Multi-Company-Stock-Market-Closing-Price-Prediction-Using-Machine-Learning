@@ -1,4 +1,4 @@
-# Stock Price Prediction using Machine Learning
+# Stock Market Closing Price Prediction Using Machine Learning - Regression
 Stock Price Prediction using Machine Learning
 
 📌 Project Overview
@@ -21,6 +21,47 @@ This project demonstrates the application of machine learning techniques to fina
 - Build a regression model.
 - Evaluate model performance.
 - Predict stock closing prices.
+
+## 📊 Dataset – Companies Included
+
+This project uses historical stock market data from multiple companies across different industries.
+
+### 🏢 Companies
+
+| No. | Company Name | No. of Records |
+|---:|---|---:|
+| 1 | Salesforce / Slack | 5,226 |
+| 2 | Southwest Airlines | 5,226 |
+| 3 | Marriott | 5,226 |
+| 4 | Nike | 5,225 |
+| 5 | Apple | 5,225 |
+| 6 | Costco | 5,225 |
+| 7 | The Walt Disney Company | 5,225 |
+| 8 | AMD | 5,225 |
+| 9 | American Express | 5,225 |
+| 10 | NVIDIA | 5,225 |
+| 11 | American Eagle Outfitters | 5,225 |
+| 12 | Starbucks | 5,225 |
+| 13 | Google | 5,225 |
+| 14 | Amazon | 5,225 |
+| 15 | Toyota | 5,225 |
+| 16 | Johnson & Johnson | 5,225 |
+| 17 | FedEx | 5,225 |
+| 18 | Netflix | 5,225 |
+| 19 | Foot Locker | 5,225 |
+| 20 | The Coca-Cola Company | 5,225 |
+| 21 | Microsoft | 5,225 |
+| 22 | 3M | 5,225 |
+| 23 | Adobe | 5,225 |
+| 24 | Cisco | 5,225 |
+| 25 | McDonald's | 5,225 |
+| 26 | JPMorgan Chase & Co. | 5,225 |
+| 27 | Target | 5,225 |
+| 28 | Hershey Company | 5,224 |
+| 29 | Logitech | 5,224 |
+| 30 | Colgate-Palmolive | Not specified |
+
+**Total Companies:** 30
 
 🛠️ Technologies Used
 
