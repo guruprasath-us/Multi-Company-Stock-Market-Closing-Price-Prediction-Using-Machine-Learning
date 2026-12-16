@@ -1,4 +1,4 @@
-# Stock Market Closing Price Prediction Using Machine Learning - Regression
+# Multi-Company Stock Market Closing Price Prediction Using Machine Learning - Regression
 Stock Price Prediction using Machine Learning
 
 📌 Project Overview
